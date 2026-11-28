@@ -2,7 +2,7 @@
 
 作者：唐哲马（Jamal）
 原文：https://tzm1111.github.io/jamal-tzbaby/
-页面更新：2026-11-19（页面维护日期，不代表文章首次创作日期）
+页面更新：2026-11-28（页面维护日期，不代表文章首次创作日期）
 
 # Business first. AI where it matters.
 
@@ -49,7 +49,7 @@ AI 产品经理 · 电商智能客服与服务体验 在阿里巴巴店小蜜做
 - [我的 AI 工作系统：如何让一次经验变成下一次的能力](https://tzm1111.github.io/jamal-tzbaby/posts/personal-ai-work-system/)：把值得保留的经验变成可调用、可检查、可更新的规则，为下一次工作留下可靠的起点。
 - [如何成为一名合格的 AI PM：从理解问题，到为产品判断负责](https://tzm1111.github.io/jamal-tzbaby/posts/qualified-ai-pm/)：理解问题，解释技术与方案的取舍，让设计可靠落地，并为下一轮判断找到依据。
 
-[全部 11 篇思考与方法](https://tzm1111.github.io/jamal-tzbaby/posts/)
+[全部 12 篇思考与方法](https://tzm1111.github.io/jamal-tzbaby/posts/)
 
 ## 关于我
 
