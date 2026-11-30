@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b232c"/>
+      <stop offset=".55" stop-color="#12181f"/>
+      <stop offset="1" stop-color="#0b0a09"/>
+    </linearGradient>
+    <radialGradient id="window" cx=".82" cy=".12" r=".55">
+      <stop offset="0" stop-color="#d9a860" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#d9a860" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#d9a860" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3626"/>
+      <stop offset=".35" stop-color="#33241a"/>
+      <stop offset="1" stop-color="#1d130c"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6d9b8"/>
+      <stop offset="1" stop-color="#c9b48c"/>
+    </linearGradient>
+    <radialGradient id="seal" cx=".38" cy=".35" r=".8">
+      <stop offset="0" stop-color="#e8c877"/>
+      <stop offset=".6" stop-color="#b98a2e"/>
+      <stop offset="1" stop-color="#7d5a16"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6a24"/>
+      <stop offset=".5" stop-color="#d9b45c"/>
+      <stop offset="1" stop-color="#8a6a24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1536" height="864" fill="url(#wall)"/>
+  <rect width="1536" height="864" fill="url(#window)"/>
+  <rect x="1180" y="40" width="220" height="340" fill="#d9a860" opacity=".07"/>
+  <rect x="1180" y="40" width="220" height="340" fill="none" stroke="#d9a860" stroke-opacity=".12" stroke-width="3"/>
+  <line x1="1290" y1="40" x2="1290" y2="380" stroke="#d9a860" stroke-opacity=".12" stroke-width="3"/>
+  <rect y="560" width="1536" height="304" fill="url(#desk)"/>
+  <line x1="0" y1="640" x2="1536" y2="628" stroke="#000" stroke-opacity=".25" stroke-width="2"/>
+  <line x1="0" y1="740" x2="1536" y2="730" stroke="#000" stroke-opacity=".22" stroke-width="2"/>
+  <ellipse cx="768" cy="852" rx="700" ry="40" fill="#000" opacity=".35"/>
+  <g transform="rotate(-8 1010 640)">
+    <rect x="790" y="540" width="440" height="280" rx="6" fill="url(#paper)"/>
+    <rect x="790" y="540" width="440" height="280" rx="6" fill="none" stroke="#8a744e" stroke-opacity=".5" stroke-width="2"/>
+    <polyline points="790,540 1010,700 1230,540" fill="none" stroke="#a98f62" stroke-width="2"/>
+    <polyline points="790,820 1010,668 1230,820" fill="none" stroke="#a98f62" stroke-width="2"/>
+    <circle cx="1010" cy="686" r="34" fill="url(#seal)"/>
+    <circle cx="1010" cy="686" r="34" fill="none" stroke="#6e4d12" stroke-width="2"/>
+    <circle cx="1010" cy="686" r="20" fill="none" stroke="#f0d48a" stroke-width="1.5" opacity=".7"/>
+  </g>
+  <g transform="rotate(-14 640 780)">
+    <circle cx="600" cy="780" r="26" fill="none" stroke="url(#brass)" stroke-width="10"/>
+    <rect x="622" y="772" width="120" height="14" rx="4" fill="url(#brass)"/>
+    <rect x="700" y="786" width="14" height="26" rx="3" fill="url(#brass)"/>
+    <rect x="726" y="786" width="14" height="20" rx="3" fill="url(#brass)"/>
+  </g>
+  <rect width="1536" height="864" fill="#000" opacity=".08"/>
+</svg>
