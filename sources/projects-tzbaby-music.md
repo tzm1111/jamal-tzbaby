@@ -34,7 +34,7 @@ JAMAL PRESENTS / AI MUSIC
 
 **完整曲目 10 首 ＋**
 
-- 01[Door Closes at Ten**↗**](https://music.163.com/#/song?id=3344484226)3:48
+- 01[Door Closes at Ten**↗**](https://music.163.com/#/song?id=3344484226)4:26
 
 - 02[Static on the Line**↗**](https://music.163.com/#/song?id=3344490023)4:12
 
@@ -44,7 +44,7 @@ JAMAL PRESENTS / AI MUSIC
 
 - 05[Neon Ghosts**↗**](https://music.163.com/#/song?id=3344491317)4:38
 
-- 06[Streetlight Serenade**↗**](https://music.163.com/#/song?id=3344491394)3:47
+- 06[Streetlight Serenade**↗**](https://music.163.com/#/song?id=3344491394)4:05
 
 - 07[Empty Glass Philosophy**↗**](https://music.163.com/#/song?id=3344491467)4:07
 
@@ -52,7 +52,7 @@ JAMAL PRESENTS / AI MUSIC
 
 - 09[Fading Signal**↗**](https://music.163.com/#/song?id=3344490751)3:04
 
-- 10[First Light (No Alarm)**↗**](https://music.163.com/#/song?id=3344494824)2:53
+- 10[First Light (No Alarm)**↗**](https://music.163.com/#/song?id=3344494824)4:40
 
 ![HORIZON 专辑封面](https://tzm1111.github.io/jamal-tzbaby/assets/tzbaby-360369484.jpg)
 02 / 05
@@ -71,7 +71,7 @@ JAMAL PRESENTS / AI MUSIC
 
 - 01[First Step**↗**](https://music.163.com/#/song?id=3345081086)7:09
 
-- 02[Desert Wind**↗**](https://music.163.com/#/song?id=3345081472)6:38
+- 02[Desert Wind**↗**](https://music.163.com/#/song?id=3345081472)6:39
 
 - 03[Mountain Echo**↗**](https://music.163.com/#/song?id=3345085950)3:15
 
@@ -104,7 +104,7 @@ JAMAL PRESENTS / AI MUSIC
 
 **完整曲目 11 首 ＋**
 
-- 01[Twilight Folds (暮色折纸)**↗**](https://music.163.com/#/song?id=3345133933)2:24
+- 01[Twilight Folds (暮色折纸)**↗**](https://music.163.com/#/song?id=3345133933)2:25
 
 - 02[Neon Compass (霓虹罗盘)**↗**](https://music.163.com/#/song?id=3345144807)2:20
 
@@ -151,7 +151,7 @@ JAMAL PRESENTS / AI MUSIC
 
 - 05[Dernier Métro**↗**](https://music.163.com/#/song?id=3345191343)3:55
 
-- 06[Bande Magnétique**↗**](https://music.163.com/#/song?id=3345191367)3:57
+- 06[Bande Magnétique**↗**](https://music.163.com/#/song?id=3345191367)3:58
 
 ![NEON AFRO DRIVE 专辑封面](https://tzm1111.github.io/jamal-tzbaby/assets/tzbaby-360382028.jpg)
 05 / 05
@@ -170,7 +170,7 @@ JAMAL PRESENTS / AI MUSIC
 
 - 01[City Palm**↗**](https://music.163.com/#/song?id=3345208511)2:57
 
-- 02[No GPS Love**↗**](https://music.163.com/#/song?id=3345205640)2:16
+- 02[No GPS Love**↗**](https://music.163.com/#/song?id=3345205640)2:17
 
 - 03[Glow Up**↗**](https://music.163.com/#/song?id=3345205675)3:24
 
