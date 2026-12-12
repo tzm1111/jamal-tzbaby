@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tzm1111.github.io/jamal-tzbaby/sitemap.xml
