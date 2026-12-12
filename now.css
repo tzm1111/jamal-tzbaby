@@ -47,3 +47,8 @@
   .now-footer { padding:24px 20px; }
 }
 @media(prefers-reduced-motion:reduce) { .now-entry-arrow { transition:none; } .now-entry:hover .now-entry-arrow { transform:none; } .now-section { transition:none; } .now-section:hover,.now-section:focus-within { transform:rotate(var(--tilt)); } }
+
+.now-tags { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
+.now-tag { display:inline-flex; align-items:center; min-height:44px; padding:9px 16px; border:1px solid #e7a35f88; border-radius:999px; color:var(--accent); background:#e7a35f12; font-size:13px; line-height:1.5; letter-spacing:.02em; text-decoration:none; }
+.now-tag:hover { background:#e7a35f22; }
+.now-tag:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }

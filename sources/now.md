@@ -8,6 +8,8 @@
 
 更新于 2026 年 12 月 12 日
 
+标签：[Personal Intelligence Agent](https://tzm1111.github.io/jamal-tzbaby/posts/entrustment-personal-agent/)
+
 ## 最近在做
 
 工作上，在研究售后 Agent 怎么分能力、分商家去规模化：底座统一，能力分层，交付按商家分开。不是做两个版本，是同一套能力，用不同的服务方式去接不同的商家，先把能验证的场景跑通，再谈规模。
