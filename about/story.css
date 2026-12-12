@@ -118,6 +118,7 @@ html:has(body.story-page){scroll-snap-type:none}
 .now-inner{max-width:900px;padding:110px 0}
 .now-inner .scene-copy p{max-width:680px}
 .now-date{font:11px ui-monospace,monospace;letter-spacing:1px;color:#a8a49d}
+.now-inner .scene-copy p a{color:var(--accent);border-bottom:1px solid #e7a35f66;text-decoration:none}
 .judgement-links{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
 .judgement-links .story-link{margin-top:28px}
 button.story-play{background:none;border:0;border-bottom:1px solid #e7a35f66;cursor:pointer;font:inherit;padding:0 0 8px;min-height:44px}
