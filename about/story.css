@@ -13,3 +13,38 @@
 .pin-label-line{fill:none;stroke:#d4b79277;stroke-width:.8;vector-effect:non-scaling-stroke}.map-bottom{width:430px}.map-bottom dl{grid-template-columns:1.15fr 1.25fr .75fr}.map-bottom dd.long{font-size:18px}.map-city-word{font-size:32px}.map-card-copy h2{font-size:23px}.map-buttons{flex-wrap:wrap;max-width:400px}.map-bottom dd.range{font-size:16px}.story-header nav{gap:22px}
 @media(max-width:760px){.map-bottom{width:calc(100% - 48px);bottom:48px}.map-bottom dl{grid-template-columns:1.1fr 1.3fr .6fr;gap:10px}.map-bottom dd.long{font-size:15px}.map-bottom dd.range{font-size:14px;line-height:23px}.map-buttons{max-width:62px;bottom:157px}.map-buttons button{width:100%}.map-card-copy h2{font-size:19px}.map-city-word{font-size:26px}.map-title>span:last-child{display:none}.story-header nav{gap:10px}.story-header nav button{font-size:8px}.story-header{gap:10px}.map-attribution{bottom:20px}}
 @media(max-width:760px){.story-page .city-pin text{font-size:23px;stroke-width:2px}}
+
+/* 2026-12-12 About do-now fixes: contrast, type floor, dot label, finale exits, mobile nav/title */
+.story-header button,.story-header nav a,.scene-control,.intro-main>p,.intro-pills a,.resume-grid time,.resume-grid span,.companies p,.map-title>span:last-child,.map-card-copy p,.city-story p,.map-slider,.map-bottom dt,.map-bottom small,.map-buttons button,.map-attribution,.scene-copy p,.product-metrics span,.concept-label,.maker-grid p,.finale-word>span,.scroll-hint{color:#a8a49d}
+.intro-main .intro-positioning{color:var(--accent);font-size:15px;margin-top:10px;letter-spacing:.02em}
+.intro-pills a,.resume-grid time,.scroll-hint,.map-title>span:last-child,.map-card-art>span:first-child,.map-card-copy>span,.city-story>span,.map-slider,.map-bottom dt,.map-buttons button,.map-attribution,.scene-copy .scene-no,.product-metrics span,.app-header small,.app-conversation,.task-card>span,.phone-input,.concept-label,.camp-sheet>span,.camp-sheet li span,.camp-sheet footer,.camp-badge span,.maker-grid a>span,.finale-word>span,.archive-portrait p{font-size:11px}
+.company-ali span{font-size:11px;letter-spacing:1px}
+.scene-dots button.active:after{opacity:0}
+.scene-dots button:hover:after,.scene-dots button:focus-visible:after{opacity:1;top:82px;font-size:11px;z-index:120}
+.scene-dots button:first-child:after{translate:0 0}
+.scene-dots button:last-child:after{translate:-100% 0}
+.finale-word{bottom:11%;gap:18px;z-index:5;padding:0 24px;text-align:center}
+.finale-word .finale-contact{font-size:15px;color:var(--paper);border:1px solid #e7a35f80;border-radius:999px;padding:13px 26px;background:#14120ed9;transition:border-color .3s,transform .3s}
+.finale-word .finale-contact:hover{border-color:var(--accent);transform:translateY(-2px)}
+.finale-exits{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.finale-exits a{font-size:13px;color:#d8d2c6;border:1px solid var(--line);border-radius:999px;padding:10px 18px;background:#14120eb3;transition:border-color .3s,color .3s}
+.finale-exits a:hover{border-color:#e7a35f80;color:var(--paper)}
+.finale-word .finale-email{font-size:12px;color:#a8a49d}
+@media(max-width:760px){
+.story-page{--edge:16px}
+.story-header{height:auto;flex-wrap:wrap;gap:4px 12px;padding-top:10px;padding-bottom:6px}
+.story-header .brand{font-size:20px}
+.story-header nav{order:3;width:100%;margin-left:0;gap:6px;justify-content:space-between}
+.story-header nav button,.story-header nav a{font-size:11px;padding:12px 4px;min-height:44px;display:inline-flex;align-items:center}
+.scene-control{margin-left:auto}
+.scene-control button{width:32px;height:44px}
+.scene-dots button:hover:after,.scene-dots button:focus-visible:after{top:118px;font-size:11px}
+.intro-profile{padding-top:150px}
+.resume-grid b,.resume-education>span,.resume-strength span,.companies h3,.companies p,.map-card-copy p,.map-card-copy>span,.map-buttons button,.map-attribution,.city-story>span,.city-story a,.product-metrics span,.finale-word>span{font-size:11px}
+.map-title{top:122px}
+.agent-scene .scene-copy{order:-1}
+.agent-scene .product-story{padding-top:130px}
+.finale-word{bottom:9%}
+}
+.story-page .story-header nav a{color:#a8a49d;font-size:12px}
+@media(max-width:760px){.story-page .story-header nav{justify-content:flex-start;gap:16px}.story-page .story-header nav button,.story-page .story-header nav a{font-size:11px!important;color:#a8a49d}}
