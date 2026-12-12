@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>判断账本 — Jamal</title><meta content="把文章里的核心判断登记成账：每条写清成立条件、证伪条件与复查日期，到期公开结账，对错都记。" name="description"/>
+<link href="../styles.css" rel="stylesheet"/><link href="../polish.css" rel="stylesheet"/>
+<link href="https://tzm1111.github.io/jamal-tzbaby/ledger/" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="判断账本 — Jamal" property="og:title"/>
+<meta content="把文章里的核心判断登记成账：每条写清成立条件、证伪条件与复查日期，到期公开结账，对错都记。" property="og:description"/><meta content="https://tzm1111.github.io/jamal-tzbaby/ledger/" property="og:url"/>
+<meta content="Jamal · 唐哲马" property="og:site_name"/><meta content="zh_CN" property="og:locale"/>
+<meta content="https://tzm1111.github.io/jamal-tzbaby/assets/social-card.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/><meta content="判断账本 — Jamal" name="twitter:title"/>
+<meta content="把文章里的核心判断登记成账：每条写清成立条件、证伪条件与复查日期，到期公开结账，对错都记。" name="twitter:description"/><meta content="https://tzm1111.github.io/jamal-tzbaby/assets/social-card.jpg" name="twitter:image"/>
+<link href="../feed.xml" rel="alternate" title="文章订阅" type="application/atom+xml"/>
+<link href="../assets/site-chrome.css?v=20261212-7" rel="stylesheet"/>
+<style>
+.ledger-wrap{max-width:860px;margin:0 auto;padding:128px 28px 90px}
+.ledger-wrap .kicker{color:var(--accent,#dda660)}
+.ledger-wrap h1{font-size:clamp(34px,6vw,54px);margin:14px 0 16px;letter-spacing:-.02em}
+.ledger-intro{color:#c9c4ba;font-size:16px;line-height:1.9;max-width:680px;margin:0 0 12px}
+.ledger-intro b{color:var(--paper,#f0ece3)}
+.ledger-stats{color:#a8a49d;font-size:13px;margin:0 0 40px}
+.ledger-stats b{color:var(--accent,#dda660);font-weight:600}
+.ledger-list{display:grid;gap:14px}
+.ledger-card{border:1px solid rgba(240,236,227,.14);border-radius:18px;background:rgba(240,236,227,.025);scroll-margin-top:110px;transition:border-color .3s}
+.ledger-card:target,.ledger-card.open{border-color:rgba(221,166,96,.5)}
+.ledger-head{width:100%;display:flex;align-items:center;gap:16px;text-align:left;background:none;border:0;cursor:pointer;padding:20px 22px;min-height:44px}
+.ledger-no{font:600 12px ui-monospace,Menlo,monospace;color:var(--accent,#dda660);letter-spacing:.1em;flex:none}
+.ledger-main{flex:1;display:grid;gap:5px;min-width:0}
+.ledger-main strong{font-size:17px;line-height:1.55;color:var(--paper,#f0ece3)}
+.ledger-meta{font-size:12.5px;color:#a8a49d;line-height:1.6}
+.ledger-status{flex:none;font-size:12px;color:var(--accent,#dda660);border:1px solid rgba(221,166,96,.45);border-radius:999px;padding:4px 11px;white-space:nowrap}
+.ledger-chev{flex:none;color:#a8a49d;font-size:16px;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.ledger-card.open .ledger-chev{transform:rotate(45deg)}
+.ledger-body{padding:2px 22px 24px 54px}
+.ledger-claim{font-size:15.5px;line-height:1.9;color:#e6e1d6;margin:0 0 16px}
+.ledger-body blockquote{margin:0 0 20px;padding:12px 16px;border-left:2px solid var(--accent,#dda660);color:#c9c4ba;font-size:14.5px;line-height:1.85;background:rgba(221,166,96,.05)}
+.ledger-body blockquote a{display:inline-flex;align-items:center;min-height:44px;margin-left:10px;color:var(--accent,#dda660);text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.ledger-body dl{margin:0;display:grid;gap:14px}
+.ledger-body dt{font-size:12px;letter-spacing:.14em;color:var(--accent,#dda660);margin-bottom:4px}
+.ledger-body dd{margin:0;font-size:14.5px;line-height:1.85;color:#c9c4ba}
+.ledger-foot{margin-top:44px;color:#a8a49d;font-size:13.5px;line-height:1.9}
+.ledger-foot a{color:var(--accent,#dda660);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){.ledger-wrap{padding:104px 18px 70px}.ledger-head{padding:17px 16px;gap:11px}.ledger-body{padding:2px 16px 20px}.ledger-status{display:none}.ledger-main strong{font-size:15.5px}}
+@media(prefers-reduced-motion:reduce){.ledger-chev,.ledger-card{transition:none}}
+</style></head>
+<body>
+<header class="site-chrome"><div class="site-chrome-inner"><a aria-label="Jamal — 首页" class="brand" href="../">jamal<span>.</span></a><nav aria-label="主导航" class="site-chrome-nav"><a href="../#projects">一些 Vibe</a><a href="../posts/" aria-current="page">思考</a><a href="../about/">作者</a><button type="button" class="tzb-nav-btn" aria-label="听 TZBABY" title="听 TZBABY"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="15" height="15"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></button></nav></div></header>
+<main class="ledger-wrap">
+<span class="kicker">JUDGEMENT LEDGER</span>
+<h1>判断账本</h1>
+<p class="ledger-intro">文章写完不算完。这里登记我在文章里下过的核心判断：每条写清<b>成立条件、证伪条件和复查日期</b>。到期公开结账——<b>对了记对，错了记错</b>，不悄悄改口。</p>
+<p class="ledger-stats">共 <b>10</b> 条 · 最近复查 <b>2027-03</b> · 2027-06 五条 · 2027-12 四条 · 状态全部待结算</p>
+<div class="ledger-list">
+<article class="ledger-card" id="j8">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j8-body">
+<span class="ledger-no">08</span>
+<span class="ledger-main"><strong>易验证任务先被模型报价重新计价；提示词手艺保质期短</strong>
+<span class="ledger-meta">出处《当智力可以按次购买》 · 复查 2027-03 · 置信 70%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j8-body" hidden>
+<p class="ledger-claim">产出越容易验证，模型报价越容易成为参照、任务价格越先被压；靠熟记模型偏好写法的手艺，能单独卖价的时间很短。</p>
+<blockquote>“产出越容易验证，模型给出的报价越容易成为参照。”<a href="../posts/intelligence-by-the-call/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>整理、归纳、初审类易验任务的外包与岗位报价先受冲击，提示词类课程与岗位快速贬值或被工作流吸收。</dd>
+<dt>证伪条件</dt><dd>易验任务价格坚挺、提示词专长长期保持溢价且未被产品吸收。</dd>
+<dt>结算方式</dt><dd>查招聘 JD、课程产品、自由职业平台报价的公开变化；看同岗位两类任务的价格是否分化。不引用未核实的薪资数字。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j1">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j1-body">
+<span class="ledger-no">01</span>
+<span class="ledger-main"><strong>Personal Agent 不是独立品类，是协作方式</strong>
+<span class="ledger-meta">出处《托付，才是 Personal Agent 真正的产品》 · 复查 2027-06 · 置信 65%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j1-body" hidden>
+<p class="ledger-claim">Personal Agent 未必是独立产品类别，它是 Agent 替人承担管理成本的协作方式；主流产品会往 Session 之上加路由编排层走。</p>
+<blockquote>“PA 化的本质……是它开始替你承担管理成本。你省下来的不是时间，是注意力。”<a href="../posts/entrustment-personal-agent/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>Claude、TRAE 等继续把多 Session 编排做进主产品，而非只做单任务 Agent。</dd>
+<dt>证伪条件</dt><dd>到复查日，主流产品仍以单 Session 对话为中心、编排层被砍或无人用；或出现一个与编排无关、靠独立品类定义站住的 PA 产品形态。</dd>
+<dt>结算方式</dt><dd>查 Claude、TRAE 等官方产品更新：编排层是否保留、是否进默认入口；对照文章举的 Duet / Cowork / TRAE 宝现状。按机制结算，不对产品名。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j3">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j3-body">
+<span class="ledger-no">03</span>
+<span class="ledger-main"><strong>代码护城河贬值，判断、信任、履约变贵</strong>
+<span class="ledger-meta">出处《代码藏不住了之后，什么才藏得住》 · 复查 2027-06 · 置信 70%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j3-body" hidden>
+<p class="ledger-claim">克隆成本坍缩后，护城河从“看不到代码”挪到服务能力与业务理解；反制手段会从加密加壳转向抬高逆向者的 Token 成本。</p>
+<blockquote>“代码越来越容易复制，判断、信任、履约，才是越来越贵的东西。”<a href="../posts/rea-reverse-engineer-anything/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>逆向与克隆工具持续可用且便宜；厂商推出诱饵、撑包等反制。</dd>
+<dt>证伪条件</dt><dd>逆向工具被法律或技术有效封死、克隆成本回升；或代码保密重新成为主要竞争壁垒且无反制生态出现。</dd>
+<dt>结算方式</dt><dd>查逆向工具仓库的存活与更新、公开的反制案例、厂商条款变化。只验方向，不引用未独立验证的星数与倍数。边界不变：只拆自己的、或明确授权的软件。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j5">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j5-body">
+<span class="ledger-no">05</span>
+<span class="ledger-main"><strong>“未转人工”式自主解决率会被结果证据口径取代</strong>
+<span class="ledger-meta">出处《售后 Agent 的价值，是让事情真正往前走》 · 复查 2027-06 · 置信 60%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j5-body" hidden>
+<p class="ledger-claim">只以“未转人工”估算的自主解决是代理指标，行业口径会向任务完成证据移动：动作成功、状态可确认、重复进线与风险不恶化。</p>
+<blockquote>“没有转交的会话，可能仍未完成任务。”<a href="../posts/agent-work-system/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>厂商与平台对外指标开始带结果证据与复访口径。</dd>
+<dt>证伪条件</dt><dd>到复查日主流对外口径仍只有转人工率类代理指标，无结果层指标出现。</dd>
+<dt>结算方式</dt><dd>只查公开产品页、白皮书与发布会口径。行业通用判断，不引用任何公司内部数据与具体指标。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j6">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j6-body">
+<span class="ledger-no">06</span>
+<span class="ledger-main"><strong>Agent 竞争点从功能转向流程可维护性</strong>
+<span class="ledger-meta">出处《我从 Decagon 学到的，不是产品功能》 · 复查 2027-06 · 置信 65%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j6-body" hidden>
+<p class="ledger-claim">Agent 产品真正的竞争不在功能清单，在上线后谁能持续修改行为：业务能读懂流程、改完能测试回放、出错能看轨迹。</p>
+<blockquote>“功能可以被复制。持续拥有和改进 Agent 行为的方式，更值得研究。”<a href="../posts/decagon-lessons/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>主流 Agent 平台把流程编辑、回放测试、运行轨迹做成核心卖点。</dd>
+<dt>证伪条件</dt><dd>竞争仍停留在模型与功能清单，维护闭环无人做或做了没人用。</dd>
+<dt>结算方式</dt><dd>查 Decagon 及同类产品官方文档与发布：流程编排、测试回放、轨迹观测是否成标配。只登记行业判断。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j9">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j9-body">
+<span class="ledger-no">09</span>
+<span class="ledger-main"><strong>完整 PRD 证明不了学会；三层追问区分理解与生成</strong>
+<span class="ledger-meta">出处《我如何设计一套五周 AI PM 实战训练》 · 复查 2027-06 · 置信 65%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j9-body" hidden>
+<p class="ledger-claim">学员交出完整 PRD 证明不了学会；围绕指标追问定义、基线、原因，能暴露理解缺口，区分真理解与 AI 生成的完整材料。</p>
+<blockquote>“学员交来一份完整 PRD，我并不会立刻认为他学会了。”<a href="../posts/learn-ai-pm/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>后续训练中，追问结果与学员后续独立项目表现相关；答辩暴露的缺口能在修订中被补上。</dd>
+<dt>证伪条件</dt><dd>追问表现与后续独立工作能力无关，或完整材料本身已足够预测能力。</dd>
+<dt>结算方式</dt><dd>用训练记录脱敏汇总结算：追问结论与后续交付质量对照，标注样本量，不点名、不发可识别材料。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j2">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j2-body">
+<span class="ledger-no">02</span>
+<span class="ledger-main"><strong>决定权转到 Agent 后，平台从卖眼球变卖成交</strong>
+<span class="ledger-meta">出处《托付，才是 Personal Agent 真正的产品》 · 复查 2027-12 · 置信 55%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j2-body" hidden>
+<p class="ledger-claim">Agent 替用户做决定后，平台失去详情页与推荐流触达，赚钱逻辑被迫从卖眼球转向卖成交。</p>
+<blockquote>“决定权一旦转移，赚钱的逻辑就得跟着变，从卖眼球变成卖成交。”<a href="../posts/entrustment-personal-agent/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>Agent 购物与下单量级增长，平台开始向 Agent 通道收费或为成交付费。</dd>
+<dt>证伪条件</dt><dd>Agent 通道长期零费或被平台封堵且无成交分成模式出现；广告与竞价排名收入结构无可见变化。</dd>
+<dt>结算方式</dt><dd>查公开证据：平台与 Agent 厂商的接入与分成政策、财报口径、官方公告。只登记机制判断，不把任何未公开确认的谈判当事实。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j4">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j4-body">
+<span class="ledger-no">04</span>
+<span class="ledger-main"><strong>验证成本决定规模边界</strong>
+<span class="ledger-meta">出处《三千个 Agent 之后，瓶颈在人身上》 · 复查 2027-12 · 置信 75%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j4-body" hidden>
+<p class="ledger-claim">生产可趋近无限，验证不行；一项工作能扩多大，取决于结果能否被系统低成本核对，没有可核对状态的话术撑不起规模。</p>
+<blockquote>“验证的成本，决定了规模的边界。”<a href="../posts/ai-management/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>大规模 Agent 应用的瓶颈集中在验收、真值、一致性错误，而非生成能力。</dd>
+<dt>证伪条件</dt><dd>出现大规模部署且验收靠模型自报、无独立真值仍长期稳定运行的公开案例。</dd>
+<dt>结算方式</dt><dd>查公开复盘、事故与产品设计：结果证据、独立验证路径是否成标配。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j7">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j7-body">
+<span class="ledger-no">07</span>
+<span class="ledger-main"><strong>AI 短剧：人人能制作 ≠ 人人能赚钱</strong>
+<span class="ledger-meta">出处《AI 短剧真的赚钱吗？》 · 复查 2027-12 · 置信 70%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j7-body" hidden>
+<p class="ledger-claim">生成成本下降只解决生产资格；瓶颈转移到选题判断、返工审核与分发，成功者会出现，但“人人能制作”远不等于“人人能赚钱”。</p>
+<blockquote>“效率提高之后，瓶颈可能从生成转移到判断和审核。”<a href="../posts/ai-drama-business/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>行业收入集中在少数作品、IP 与制作服务，普通创作者收益微薄。</dd>
+<dt>证伪条件</dt><dd>出现可信数据证明普通 AI 短剧创作者普遍盈利，或生成成本下降直接带来广泛收入增长。</dd>
+<dt>结算方式</dt><dd>查平台分成政策、行业报告、公开的创作者收入分布；作品、制作服务、IP 三种生意分别结算，不拿自媒体个案当分布。</dd></dl>
+</div></article>
+<article class="ledger-card" id="j10">
+<button class="ledger-head" type="button" aria-expanded="false" aria-controls="j10-body">
+<span class="ledger-no">10</span>
+<span class="ledger-main"><strong>考核从查作品转向查解释与迁移</strong>
+<span class="ledger-meta">出处《AI 时代，大学应该学什么？》 · 复查 2027-12 · 置信 55%</span></span>
+<span class="ledger-status">待结算</span><span class="ledger-chev" aria-hidden="true">＋</span></button>
+<div class="ledger-body" id="j10-body" hidden>
+<p class="ledger-claim">答案可生成之后，大学与训练的考核会从“交了什么”转向“为什么这样做、条件变了怎么办”，观察理解能否迁移。原文标注：这是设想，未验证。</p>
+<blockquote>“真正值得观察的，是理解能否迁移到新问题里。”<a href="../posts/university-in-ai-age/">读原文 →</a></blockquote>
+<dl><dt>成立条件</dt><dd>高校与课程考核加入答辩、变条件、反例处理等解释性环节。</dd>
+<dt>证伪条件</dt><dd>考核仍只查最终作品且生成代做未引发考核方式变化。</dd>
+<dt>结算方式</dt><dd>查高校公开考核政策与课程大纲变化。置信度保留原文的克制：设想，未验证。</dd></dl>
+</div></article>
+</div>
+<p class="ledger-foot">结算结果会更新在本页，并通过 <a href="../feed.xml">RSS</a> 发出。想看判断的来龙去脉，从<a href="../posts/">全部思考</a>读起。</p>
+</main>
+<footer><div class="footer-bottom" style="max-width:860px;margin:0 auto;padding:0 28px 40px;display:flex;gap:22px;flex-wrap:wrap;align-items:center">
+<p>© 2026 唐哲马 · Business first.</p>
+<nav style="display:flex;gap:18px;flex-wrap:wrap"><a href="../#projects">一些 Vibe</a><a href="../posts/">思考</a><a href="../about/">作者</a><a href="../#contact">联系</a><a href="../feed.xml">订阅 RSS</a></nav>
+</div></footer>
+<style>.tzb-nav-btn{appearance:none;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:0;white-space:nowrap}.tzb-nav-btn:hover{color:var(--paper,#f0ece3)}.nav .tzb-nav-btn{padding:19px 10px;position:relative}.tzb-inline-play{appearance:none;border:1px solid rgba(221,166,96,.45);background:transparent;color:#dda660;border-radius:999px;width:26px;height:26px;display:inline-grid;place-content:center;cursor:pointer;font-size:10px;line-height:1;padding:0 0 0 2px;flex:none}@media(hover:hover){.tzb-inline-play:hover{background:rgba(221,166,96,.14)}}</style>
+<script>(function(){var B='../',K='tzbaby-player-v1',loaded=false,pending=null;
+function st(){try{return JSON.parse(localStorage.getItem(K))}catch(e){return null}}
+function refresh(){var s=st(),b=document.querySelector('.tzb-nav-btn');if(!b)return;var r=!!(s&&s.listened);b.classList.toggle('tzb-resume',r);b.setAttribute('aria-label',r?'\u7ee7\u7eed\u542c TZBABY':'\u542c TZBABY');b.title=r?'\u7ee7\u7eed\u542c TZBABY':'\u542c TZBABY'}
+window.__TZBABY_REFRESH_NAV__=refresh;
+function go(opts){if(window.TZBABYPlayer){window.TZBABYPlayer.open(opts);return}pending=opts;if(loaded)return;loaded=true;window.__TZBABY_BASE__=B;
+var c=document.createElement('link');c.rel='stylesheet';c.href=B+'assets/tzbaby-player.css?v=20261212-1';document.head.appendChild(c);
+var s=document.createElement('script');s.src=B+'assets/tzbaby-player.js?v=20261212-1';s.onload=function(){if(pending)window.TZBABYPlayer.open(pending);pending=null};document.body.appendChild(s)}
+document.addEventListener('click',function(e){var n=e.target.closest('.tzb-nav-btn');if(n){e.preventDefault();go({resume:true});return}
+var p=e.target.closest('[data-tzbaby-play]');if(p){e.preventDefault();go({trackId:p.getAttribute('data-tzbaby-play')})}});
+refresh();})();</script>
+<script src="../assets/site-chrome.js?v=20261212-7"></script>
+<script src="../assets/analytics.js?v=20261212-3"></script>
+<script src="../assets/ledger-data.js?v=20261212-1"></script>
+<script>
+(function(){
+ if(window.JamalAnalytics)window.JamalAnalytics.track('ledger_view',{path:location.pathname});
+ function setOpen(card,open){
+  card.classList.toggle('open',open);
+  var head=card.querySelector('.ledger-head'),body=card.querySelector('.ledger-body');
+  head.setAttribute('aria-expanded',open?'true':'false');body.hidden=!open;
+ }
+ document.querySelectorAll('.ledger-card').forEach(function(card){
+  card.querySelector('.ledger-head').addEventListener('click',function(){
+   var open=!card.classList.contains('open');setOpen(card,open);
+   if(open&&window.JamalAnalytics)window.JamalAnalytics.track('ledger_expand',{id:card.id});
+  });
+ });
+ function fromHash(){
+  var id=(location.hash||'').slice(1);if(!id)return;
+  var card=document.getElementById(id);
+  if(card&&card.classList.contains('ledger-card')){setOpen(card,true);
+   setTimeout(function(){card.scrollIntoView({block:'start'})},60);}
+ }
+ window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</body></html>
