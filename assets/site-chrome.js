@@ -24,6 +24,27 @@
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') close();
     });
+
+    /* Scroll-condense: taller, more transparent pill at top; slimmer glass
+       pill once scrolled (keaton.top-style mechanism, our dimensions). */
+    var ticking = false;
+    function onScroll() {
+      header.classList.toggle('is-condensed', window.scrollY > 24);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+    }, { passive: true });
+    onScroll();
+
+    /* Active entry: persistent underline for the section being read. */
+    var path = window.location.pathname;
+    var section = /\/posts\//.test(path) ? '思考'
+      : /\/about\//.test(path) ? '作者'
+      : /\/(projects|now)\//.test(path) ? '一些 Vibe' : null;
+    if (section) header.querySelectorAll('.site-chrome-nav a').forEach(function (a) {
+      if (a.textContent.trim() === section) a.setAttribute('aria-current', 'page');
+    });
   }
 
   /* NEW badge: generated from data-date, within 14 days of today. */
