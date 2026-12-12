@@ -29,7 +29,7 @@ const POSTS={
     <div class="article-table-wrap"><table><thead><tr><th>可以借鉴</th><th>需要重新定义</th></tr></thead><tbody><tr><td>自然语言表达工作流程</td><td>哪些条件允许进入协商或处理</td></tr><tr><td>修改后先测试与回放</td><td>本场景里的典型失败和异常样本</td></tr><tr><td>用轨迹解释 Agent 行为</td><td>订单、知识与工具返回之间的证据关系</td></tr></tbody></table></div>
     <p>关键阈值还需要校准。我不会把“流程能写出来”当作“流程已经可以稳定运行”。产品能力应该让业务判断更清晰，而不是让复杂判断藏在更漂亮的配置界面里。</p>
     <p class="essay-ending">功能可以被复制。持续拥有和改进 Agent 行为的方式，更值得研究。</p>`},
-  'ai-drama-business':{mark:'AI DRAMA',format:'商业评论',tags:'内容生意 · AI 短剧',title:'AI 短剧真的赚钱吗？',deck:'生成便宜了，但观众没有因此多出一小时。',visual:'covers/ai-drama-business.webp',body:`
+  'ai-drama-business':{mark:'AI DRAMA',format:'商业评论',tags:'内容生意 · AI 短剧',title:'AI 短剧的三种生意',deck:'生成便宜了，但观众没有因此多出一小时。',visual:'covers/ai-drama-business.webp',body:`
     <p class="opening-paragraph">“一个人也能做短剧”解决的是生产资格，不是赚钱资格。我研究 AI 短剧时，最想拆开的就是这两个常被混在一起的问题。</p>
     <p>画面生成更快、团队可以更小，这些变化确实有意义。但观众是否点开、是否看完、是否愿意继续看，仍然取决于内容和分发。制作成本下降，并不会自动提高一部作品的吸引力。</p>
     <div class="economic-equation"><span>一门内容生意</span><p>收入 − 制作 − 分发 − 返工</p><small>成本里省下的一部分，不能直接当作利润。</small></div>
