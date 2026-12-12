@@ -34,6 +34,10 @@ AI 产品经理 · 智能客服与服务体验。
 
 店小蜜 · 商家 AI 客服智能体
 
+**现在 · 并行研究**
+
+[Personal Intelligence Agent](https://tzm1111.github.io/jamal-tzbaby/posts/entrustment-personal-agent/) — 研究个人智能系统：研究、挑战判断、沉淀认知、把判断变成行动
+
 
 **♧ 关注** 业务理解AI 产品数据与判断创造与教学
 

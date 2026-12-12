@@ -149,3 +149,10 @@ button.story-play{background:none;border:0;border-bottom:1px solid #e7a35f66;cur
  .intro-main .intro-lead{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.evidence-grid a{transition:none}}
+
+.parallel-research{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.story-page .parallel-research>span{display:block;color:var(--accent);font:11px ui-monospace,monospace;letter-spacing:1.5px}
+.parallel-research a{display:inline-block;margin-top:11px;color:var(--paper);font-size:17px;font-weight:650;line-height:1.45;text-decoration:none;border-bottom:1px solid #e7a35f66;padding-bottom:3px}
+.parallel-research a:hover{color:var(--accent)}
+.companies .parallel-research p{margin-top:8px}
+@media(max-width:760px){.parallel-research a{font-size:16px}}
