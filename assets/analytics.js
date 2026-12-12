@@ -1,9 +1,8 @@
-/* Analytics integration — prepared 2026-12-12, DISABLED until TANG fills the ID.
+/* Analytics integration — prepared 2026-12-12, enabled 2026-12-12 with TANG's Umami Website ID.
  *
  * Recommended service: Umami Cloud (Hobby plan is free for 1 website /
  * 100k events per month, cookieless, custom events with properties).
- * To enable: sign up at umami.is, add website tzm1111.github.io/jamal-tzbaby,
- * copy the Website ID into UMAMI_WEBSITE_ID below, push. Nothing else changes.
+ * Website registered in Umami Cloud as domain tzm1111.github.io.
  * China accessibility of cloud.umami.is is unverified; if the script is
  * blocked for mainland visitors, events simply do not fire (no page impact).
  *
@@ -17,7 +16,7 @@
  * No cookies, no personal data, no fingerprinting in this file.
  */
 (function () {
-  var UMAMI_WEBSITE_ID = ''; /* <-- TANG: paste Umami Website ID here to enable */
+  var UMAMI_WEBSITE_ID = '716656e6-17e3-42cb-a865-c3d29226d810';
   var queue = [];
   window.JamalAnalytics = {
     track: function (name, props) {
