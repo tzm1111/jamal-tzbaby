@@ -72,11 +72,11 @@
     dock.setAttribute('aria-label', 'TZBABY 播放器');
     var groups = ALBUMS.map(function (a) {
       var rows = a.tracks.map(function (t) {
-        return '<button type="button" class="tzb-track" data-tzb-track="' + t.id + '">' +
+        return '<button type="button" class="tzb-track" data-tzb-track="' + t.id + '" aria-label="播放《' + t.title + '》，' + a.name + '，时长 ' + t.dur + '">' +
           '<span class="tzb-eq">▶</span><span class="tzb-t">' + t.title + '</span>' +
           '<time>' + t.dur + '</time></button>';
       }).join('');
-      return '<div class="tzb-group"><h4>' + a.name + '</h4>' + rows + '</div>';
+      return '<div class="tzb-group" role="group" aria-label="' + a.name + '"><h4>' + a.name + '</h4>' + rows + '</div>';
     }).join('');
     dock.innerHTML =
       '<div class="tzb-bar">' +
@@ -85,11 +85,12 @@
         '<button type="button" class="tzb-btn" data-tzb="prev" aria-label="上一首">' + ICONS.prev + '</button>' +
         '<button type="button" class="tzb-btn tzb-play" data-tzb="toggle" aria-label="播放">' + ICONS.play + '</button>' +
         '<button type="button" class="tzb-btn" data-tzb="next" aria-label="下一首">' + ICONS.next + '</button>' +
-        '<button type="button" class="tzb-btn" data-tzb="expand" aria-label="展开曲目" aria-expanded="false">' + ICONS.list + '</button>' +
+        '<button type="button" class="tzb-btn" data-tzb="expand" aria-label="展开曲目" aria-expanded="false" aria-controls="tzb-panel">' + ICONS.list + '</button>' +
         '<button type="button" class="tzb-btn" data-tzb="close" aria-label="关闭播放器">' + ICONS.close + '</button>' +
       '</div>' +
-      '<div class="tzb-panel"><div class="tzb-status"></div>' + groups + '</div>' +
-      '<div class="tzb-progress" role="slider" aria-label="播放进度" tabindex="0"><i></i></div>';
+      '<div class="tzb-panel" id="tzb-panel" aria-label="曲目列表"><div class="tzb-status"></div>' + groups + '</div>' +
+      '<div class="tzb-progress" role="slider" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0:00" tabindex="0"><i></i></div>' +
+      '<div class="tzb-live" aria-live="polite" role="status"></div>';
     document.body.appendChild(dock);
     els = {
       cover: dock.querySelector('.tzb-cover'),
@@ -99,7 +100,8 @@
       expand: dock.querySelector('[data-tzb="expand"]'),
       status: dock.querySelector('.tzb-status'),
       bar: dock.querySelector('.tzb-progress i'),
-      progress: dock.querySelector('.tzb-progress')
+      progress: dock.querySelector('.tzb-progress'),
+      live: dock.querySelector('.tzb-live')
     };
     dock.addEventListener('click', function (ev) {
       var trackBtn = ev.target.closest('[data-tzb-track]');
@@ -122,6 +124,29 @@
       audio.currentTime = audio.duration * Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width));
       saveState(!audio.paused);
     });
+    els.progress.addEventListener('keydown', function (ev) {
+      if (!audio.duration) return;
+      var handled = true;
+      if (ev.key === 'ArrowRight' || ev.key === 'ArrowUp') audio.currentTime = Math.min(audio.duration, audio.currentTime + 5);
+      else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowDown') audio.currentTime = Math.max(0, audio.currentTime - 5);
+      else if (ev.key === 'PageUp') audio.currentTime = Math.min(audio.duration, audio.currentTime + 15);
+      else if (ev.key === 'PageDown') audio.currentTime = Math.max(0, audio.currentTime - 15);
+      else if (ev.key === 'Home') audio.currentTime = 0;
+      else if (ev.key === 'End') audio.currentTime = Math.max(0, audio.duration - 1);
+      else handled = false;
+      if (handled) { ev.preventDefault(); updateProgress(); saveState(!audio.paused); }
+    });
+    dock.addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Escape') return;
+      ev.preventDefault();
+      if (dock.classList.contains('tzb-expanded')) {
+        dock.classList.remove('tzb-expanded');
+        els.expand.setAttribute('aria-expanded', 'false');
+        els.expand.setAttribute('aria-label', '展开曲目');
+        els.expand.focus();
+      } else close();
+    });
+    document.body.classList.add('tzb-dock-open');
     requestAnimationFrame(function () { dock.classList.add('tzb-open'); });
   }
 
@@ -132,8 +157,14 @@
     els.title.textContent = t.title;
     els.album.textContent = t.album + ' · TZBABY';
     dock.querySelectorAll('[data-tzb-track]').forEach(function (b) {
-      b.classList.toggle('tzb-current', b.getAttribute('data-tzb-track') === t.id);
+      var cur = b.getAttribute('data-tzb-track') === t.id;
+      b.classList.toggle('tzb-current', cur);
+      if (cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
     });
+    if (els.live && els.live.getAttribute('data-track') !== t.id) {
+      els.live.setAttribute('data-track', t.id);
+      els.live.textContent = '正在播放：' + t.title + '，' + t.album;
+    }
     if ('mediaSession' in navigator) {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: t.title, artist: 'TZBABY', album: t.album,
@@ -184,6 +215,9 @@
   function close() {
     saveState(false);
     audio.pause();
+    document.body.classList.remove('tzb-dock-open');
+    var navBtn = document.querySelector('.tzb-nav-btn');
+    if (navBtn && dock && dock.contains(document.activeElement)) navBtn.focus();
     if (dock) {
       dock.classList.remove('tzb-open');
       var d = dock; dock = null;
@@ -197,8 +231,19 @@
   audio.addEventListener('error', function () {
     if (els.status) els.status.textContent = '这一首没加载出来，换一首试试。';
   });
+  function fmt(sec) {
+    sec = Math.max(0, Math.floor(sec || 0));
+    return Math.floor(sec / 60) + ':' + ('0' + (sec % 60)).slice(-2);
+  }
+  function updateProgress() {
+    if (!els.bar || !audio.duration) return;
+    var pct = audio.currentTime / audio.duration * 100;
+    els.bar.style.width = pct + '%';
+    els.progress.setAttribute('aria-valuenow', String(Math.round(pct)));
+    els.progress.setAttribute('aria-valuetext', fmt(audio.currentTime) + ' / ' + fmt(audio.duration));
+  }
   audio.addEventListener('timeupdate', function () {
-    if (els.bar && audio.duration) els.bar.style.width = (audio.currentTime / audio.duration * 100) + '%';
+    updateProgress();
     var now = Date.now();
     if (now - saveTimer > 5000) { saveTimer = now; saveState(!audio.paused); }
   });

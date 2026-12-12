@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>订阅 — Jamal</title><meta content="用 RSS 订阅唐哲马的思考与方法：新文章和判断账本结算会送到你的阅读器，不用记网址，也不用注册账号。" name="description"/>
+<link href="../styles.css" rel="stylesheet"/><link href="../polish.css" rel="stylesheet"/>
+<link href="https://tzm1111.github.io/jamal-tzbaby/subscribe/" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="订阅 — Jamal" property="og:title"/>
+<meta content="用 RSS 订阅唐哲马的思考与方法：新文章和判断账本结算会送到你的阅读器，不用记网址，也不用注册账号。" property="og:description"/><meta content="https://tzm1111.github.io/jamal-tzbaby/subscribe/" property="og:url"/>
+<meta content="Jamal · 唐哲马" property="og:site_name"/><meta content="zh_CN" property="og:locale"/>
+<meta content="https://tzm1111.github.io/jamal-tzbaby/assets/social-card.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/><meta content="订阅 — Jamal" name="twitter:title"/>
+<meta content="用 RSS 订阅唐哲马的思考与方法：新文章和判断账本结算会送到你的阅读器，不用记网址，也不用注册账号。" name="twitter:description"/><meta content="https://tzm1111.github.io/jamal-tzbaby/assets/social-card.jpg" name="twitter:image"/>
+<link href="../feed.xml" rel="alternate" title="文章订阅" type="application/atom+xml"/>
+<link href="../assets/site-chrome.css?v=20261212-8" rel="stylesheet"/>
+<style>
+.sub-wrap{max-width:760px;margin:0 auto;padding:128px 28px 90px}
+.sub-wrap .kicker{color:var(--accent,#dda660)}
+.sub-wrap h1{font-size:clamp(34px,6vw,54px);margin:14px 0 16px;letter-spacing:-.02em}
+.sub-intro{color:#c9c4ba;font-size:16px;line-height:1.9;max-width:640px;margin:0 0 36px}
+.sub-intro b{color:var(--paper,#f0ece3)}
+.sub-card{border:1px solid rgba(240,236,227,.14);border-radius:18px;background:rgba(240,236,227,.025);padding:24px;margin-bottom:18px}
+.sub-card h2{font-size:15px;margin:0 0 6px;color:var(--paper,#f0ece3)}
+.sub-card p{color:#a8a49d;font-size:13.5px;line-height:1.8;margin:0 0 16px}
+.feed-row{display:flex;gap:10px;flex-wrap:wrap}
+.feed-url{flex:1;min-width:240px;display:flex;align-items:center;min-height:48px;padding:10px 14px;border:1px solid rgba(240,236,227,.16);border-radius:12px;background:rgba(0,0,0,.35);color:#e6e1d6;font:13px/1.5 ui-monospace,Menlo,monospace;word-break:break-all;user-select:all}
+.copy-btn{appearance:none;border:1px solid rgba(221,166,96,.6);background:rgba(221,166,96,.12);color:var(--accent,#dda660);border-radius:12px;min-height:48px;padding:10px 22px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:background .25s ease}
+.copy-btn:hover{background:rgba(221,166,96,.22)}
+.copy-btn:focus-visible,.reader-btn:focus-visible,.sub-latest a:focus-visible{outline:2px solid var(--accent,#dda660);outline-offset:3px}
+.copy-note{color:#a8a49d;font-size:12.5px;margin:12px 0 0;min-height:18px}
+.reader-row{display:flex;gap:10px;flex-wrap:wrap}
+.reader-btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border:1px solid rgba(240,236,227,.18);border-radius:999px;color:var(--paper,#f0ece3);text-decoration:none;font-size:14px;transition:border-color .25s ease,background .25s ease}
+.reader-btn:hover{border-color:rgba(221,166,96,.6);background:rgba(221,166,96,.07)}
+.sub-latest{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sub-latest a{display:flex;align-items:center;gap:14px;min-height:52px;padding:12px 16px;border:1px solid rgba(240,236,227,.13);border-radius:12px;background:rgba(240,236,227,.025);text-decoration:none;transition:border-color .25s ease,background .25s ease}
+.sub-latest a:hover{border-color:rgba(221,166,96,.6);background:rgba(221,166,96,.07)}
+.sub-latest .t{flex:1;min-width:0;color:var(--paper,#f0ece3);font-weight:600;line-height:1.5}
+.sub-latest time{flex:none;color:#a8a49d;font:12px ui-monospace,monospace}
+.sub-latest .arr{flex:none;color:var(--accent,#dda660);opacity:.6}
+.sub-foot{color:#a8a49d;font-size:13.5px;line-height:1.9;margin-top:36px}
+.sub-foot a{color:var(--accent,#dda660);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){.sub-wrap{padding:104px 18px 70px}.sub-card{padding:20px 16px}.copy-btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.copy-btn,.reader-btn,.sub-latest a{transition:none}}
+</style></head>
+<body>
+<header class="site-chrome"><div class="site-chrome-inner"><a aria-label="Jamal — 首页" class="brand" href="../">jamal<span>.</span></a><nav aria-label="主导航" class="site-chrome-nav"><a href="../#projects">一些 Vibe</a><a href="../posts/">思考</a><a href="../about/">作者</a><button type="button" class="tzb-nav-btn" aria-label="听 TZBABY" title="听 TZBABY"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="15" height="15"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></button></nav></div></header>
+<main class="sub-wrap">
+<span class="kicker">SUBSCRIBE / RSS</span>
+<h1>订阅</h1>
+<p class="sub-intro">RSS 是一种不用注册账号的订阅方式：把下面这个地址粘进你的阅读器，<b>新文章发表时会自动送到你那里</b>。没有算法排序，没有推送打扰，<b>判断账本到期结算</b>也会经这条渠道发出。</p>
+
+<section class="sub-card" aria-labelledby="feed-h">
+<h2 id="feed-h">订阅地址</h2>
+<p>复制这个地址，粘贴到任意 RSS 阅读器的“添加订阅”里即可。</p>
+<div class="feed-row">
+<span class="feed-url" id="feed-url">https://tzm1111.github.io/jamal-tzbaby/feed.xml</span>
+<button class="copy-btn" id="copy-btn" type="button">复制地址</button>
+</div>
+<p class="copy-note" id="copy-note" aria-live="polite"></p>
+</section>
+
+<section class="sub-card" aria-labelledby="reader-h">
+<h2 id="reader-h">在阅读器里打开</h2>
+<p>已经在用这些阅读器的话，点一下直接添加。</p>
+<div class="reader-row">
+<a class="reader-btn" data-reader="feedly" href="https://feedly.com/i/subscription/feed/https%3A%2F%2Ftzm1111.github.io%2Fjamal-tzbaby%2Ffeed.xml" rel="noopener" target="_blank">Feedly</a>
+<a class="reader-btn" data-reader="inoreader" href="https://www.inoreader.com/?add_feed=https%3A%2F%2Ftzm1111.github.io%2Fjamal-tzbaby%2Ffeed.xml" rel="noopener" target="_blank">Inoreader</a>
+<a class="reader-btn" data-reader="feed-scheme" href="feed://tzm1111.github.io/jamal-tzbaby/feed.xml">NetNewsWire / Reeder 等本地阅读器</a>
+</div>
+</section>
+
+<section class="sub-card" aria-labelledby="latest-h">
+<h2 id="latest-h">订阅后会收到什么</h2>
+<p>最近发表的文章长这样，更新不定期，只发写完的东西。</p>
+<ul class="sub-latest">
+<li><a href="../posts/ai-management/"><span class="t">三千个 Agent 之后，瓶颈在人身上</span><time datetime="2026-12-02">2026-12-02</time><span class="arr" aria-hidden="true">→</span></a></li>
+<li><a href="../posts/rea-reverse-engineer-anything/"><span class="t">代码藏不住了之后，什么才藏得住</span><time datetime="2026-12-01">2026-12-01</time><span class="arr" aria-hidden="true">→</span></a></li>
+<li><a href="../posts/entrustment-personal-agent/"><span class="t">托付，才是 Personal Agent 真正的产品</span><time datetime="2026-11-30">2026-11-30</time><span class="arr" aria-hidden="true">→</span></a></li>
+<li><a href="../posts/intelligence-by-the-call/"><span class="t">当智力可以按次购买</span><time datetime="2026-11-28">2026-11-28</time><span class="arr" aria-hidden="true">→</span></a></li>
+<li><a href="../posts/university-in-ai-age/"><span class="t">AI 时代，大学应该学什么？</span><time datetime="2026-11-19">2026-11-19</time><span class="arr" aria-hidden="true">→</span></a></li>
+</ul>
+</section>
+
+<p class="sub-foot">还没有阅读器？手机上可以试试 NetNewsWire（iOS 免费）或 Reeder，电脑上 Feedly 和 Inoreader 都有网页版。想先看判断的来龙去脉，从<a href="../ledger/">判断账本</a>或<a href="../posts/">全部思考</a>读起。</p>
+</main>
+<footer><div class="footer-bottom" style="max-width:760px;margin:0 auto;padding:0 28px 40px;display:flex;gap:22px;flex-wrap:wrap;align-items:center">
+<p>© 2026 唐哲马 · Business first.</p>
+<nav style="display:flex;gap:18px;flex-wrap:wrap"><a href="../#projects">一些 Vibe</a><a href="../posts/">思考</a><a href="../about/">作者</a><a href="../#contact">联系</a><a href="../subscribe/" aria-current="page">订阅 RSS</a></nav>
+</div></footer>
+<style>.tzb-nav-btn{appearance:none;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:0;white-space:nowrap}.tzb-nav-btn:hover{color:var(--paper,#f0ece3)}.nav .tzb-nav-btn{padding:19px 10px;position:relative}.tzb-inline-play{appearance:none;border:1px solid rgba(221,166,96,.45);background:transparent;color:#dda660;border-radius:999px;width:26px;height:26px;display:inline-grid;place-content:center;cursor:pointer;font-size:10px;line-height:1;padding:0 0 0 2px;flex:none}@media(hover:hover){.tzb-inline-play:hover{background:rgba(221,166,96,.14)}}</style>
+<script>(function(){var B='../',K='tzbaby-player-v1',loaded=false,pending=null;
+function st(){try{return JSON.parse(localStorage.getItem(K))}catch(e){return null}}
+function refresh(){var s=st(),b=document.querySelector('.tzb-nav-btn');if(!b)return;var r=!!(s&&s.listened);b.classList.toggle('tzb-resume',r);b.setAttribute('aria-label',r?'继续听 TZBABY':'听 TZBABY');b.title=r?'继续听 TZBABY':'听 TZBABY'}
+window.__TZBABY_REFRESH_NAV__=refresh;
+function go(opts){if(window.TZBABYPlayer){window.TZBABYPlayer.open(opts);return}pending=opts;if(loaded)return;loaded=true;window.__TZBABY_BASE__=B;
+var c=document.createElement('link');c.rel='stylesheet';c.href=B+'assets/tzbaby-player.css?v=20261212-2';document.head.appendChild(c);
+var s=document.createElement('script');s.src=B+'assets/tzbaby-player.js?v=20261212-2';s.onload=function(){if(pending)window.TZBABYPlayer.open(pending);pending=null};document.body.appendChild(s)}
+document.addEventListener('click',function(e){var n=e.target.closest('.tzb-nav-btn');if(n){e.preventDefault();go({resume:true});return}
+var p=e.target.closest('[data-tzbaby-play]');if(p){e.preventDefault();go({trackId:p.getAttribute('data-tzbaby-play')})}});
+refresh();})();</script>
+<script src="../assets/site-chrome.js?v=20261212-7"></script>
+<script src="../assets/analytics.js?v=20261212-3"></script>
+<script>
+(function(){
+ var url='https://tzm1111.github.io/jamal-tzbaby/feed.xml';
+ var btn=document.getElementById('copy-btn'),note=document.getElementById('copy-note');
+ function done(ok){
+  btn.textContent=ok?'已复制':'复制失败，长按地址手动复制';
+  note.textContent=ok?'粘贴到阅读器的“添加订阅”里就可以了。':'';
+  if(ok&&window.JamalAnalytics)window.JamalAnalytics.track('rss_copy',{path:location.pathname});
+  setTimeout(function(){btn.textContent='复制地址'},2600);
+ }
+ btn.addEventListener('click',function(){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+   navigator.clipboard.writeText(url).then(function(){done(true)},function(){fallback()});
+  }else fallback();
+  function fallback(){
+   var ta=document.createElement('textarea');ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+   document.body.appendChild(ta);ta.select();
+   var ok=false;try{ok=document.execCommand('copy')}catch(e){}
+   ta.remove();
+   if(!ok){var r=document.createRange();r.selectNodeContents(document.getElementById('feed-url'));var sel=getSelection();sel.removeAllRanges();sel.addRange(r)}
+   done(ok);
+  }
+ });
+ document.querySelectorAll('[data-reader]').forEach(function(a){
+  a.addEventListener('click',function(){
+   if(window.JamalAnalytics)window.JamalAnalytics.track('rss_reader_click',{reader:a.getAttribute('data-reader')});
+  });
+ });
+})();
+</script>
+</body></html>
