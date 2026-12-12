@@ -21,13 +21,13 @@
 .sub-card h2{font-size:15px;margin:0 0 6px;color:var(--paper,#f0ece3)}
 .sub-card p{color:#a8a49d;font-size:13.5px;line-height:1.8;margin:0 0 16px}
 .feed-row{display:flex;gap:10px;flex-wrap:wrap}
-.feed-url{flex:1;min-width:240px;display:flex;align-items:center;min-height:48px;padding:10px 14px;border:1px solid rgba(240,236,227,.16);border-radius:12px;background:rgba(0,0,0,.35);color:#e6e1d6;font:13px/1.5 ui-monospace,Menlo,monospace;word-break:break-all;user-select:all}
+.feed-url{cursor:pointer;flex:1;min-width:240px;display:flex;align-items:center;min-height:48px;padding:10px 14px;border:1px solid rgba(240,236,227,.16);border-radius:12px;background:rgba(0,0,0,.35);color:#e6e1d6;font:13px/1.5 ui-monospace,Menlo,monospace;word-break:break-all;user-select:all}
 .copy-btn{appearance:none;border:1px solid rgba(221,166,96,.6);background:rgba(221,166,96,.12);color:var(--accent,#dda660);border-radius:12px;min-height:48px;padding:10px 22px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:background .25s ease}
 .copy-btn:hover{background:rgba(221,166,96,.22)}
 .copy-btn:focus-visible,.reader-btn:focus-visible,.sub-latest a:focus-visible{outline:2px solid var(--accent,#dda660);outline-offset:3px}
 .copy-note{color:#a8a49d;font-size:12.5px;margin:12px 0 0;min-height:18px}
 .reader-row{display:flex;gap:10px;flex-wrap:wrap}
-.reader-btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border:1px solid rgba(240,236,227,.18);border-radius:999px;color:var(--paper,#f0ece3);text-decoration:none;font-size:14px;transition:border-color .25s ease,background .25s ease}
+.reader-btn{appearance:none;background:transparent;font:inherit;cursor:pointer;display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border:1px solid rgba(240,236,227,.18);border-radius:999px;color:var(--paper,#f0ece3);text-decoration:none;font-size:14px;transition:border-color .25s ease,background .25s ease}
 .reader-btn:hover{border-color:rgba(221,166,96,.6);background:rgba(221,166,96,.07)}
 .sub-latest{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .sub-latest a{display:flex;align-items:center;gap:14px;min-height:52px;padding:12px 16px;border:1px solid rgba(240,236,227,.13);border-radius:12px;background:rgba(240,236,227,.025);text-decoration:none;transition:border-color .25s ease,background .25s ease}
@@ -51,7 +51,7 @@
 <h2 id="feed-h">订阅地址</h2>
 <p>复制这个地址，粘贴到任意 RSS 阅读器的“添加订阅”里即可。</p>
 <div class="feed-row">
-<span class="feed-url" id="feed-url">https://tzm1111.github.io/jamal-tzbaby/feed.xml</span>
+<span class="feed-url" id="feed-url" title="点击复制订阅地址" role="button" tabindex="0" aria-label="订阅地址，点击复制">https://tzm1111.github.io/jamal-tzbaby/feed.xml</span>
 <button class="copy-btn" id="copy-btn" type="button">复制地址</button>
 </div>
 <p class="copy-note" id="copy-note" aria-live="polite"></p>
@@ -63,7 +63,7 @@
 <div class="reader-row">
 <a class="reader-btn" data-reader="feedly" href="https://feedly.com/i/subscription/feed/https%3A%2F%2Ftzm1111.github.io%2Fjamal-tzbaby%2Ffeed.xml" rel="noopener" target="_blank">Feedly</a>
 <a class="reader-btn" data-reader="inoreader" href="https://www.inoreader.com/?add_feed=https%3A%2F%2Ftzm1111.github.io%2Fjamal-tzbaby%2Ffeed.xml" rel="noopener" target="_blank">Inoreader</a>
-<a class="reader-btn" data-reader="feed-scheme" href="feed://tzm1111.github.io/jamal-tzbaby/feed.xml">NetNewsWire / Reeder 等本地阅读器</a>
+<button class="reader-btn" data-reader="local-reader" id="local-reader-btn" type="button">NetNewsWire / Reeder 等本地阅读器</button>
 </div>
 </section>
 
@@ -121,6 +121,11 @@ refresh();})();</script>
    done(ok);
   }
  });
+ var localBtn=document.getElementById('local-reader-btn');
+ if(localBtn)localBtn.addEventListener('click',function(){btn.click();note.textContent='地址已复制，打开本地阅读器，在“添加订阅”里粘贴即可。';});
+ var feedUrlEl=document.getElementById('feed-url');
+ feedUrlEl.addEventListener('click',function(){btn.click()});
+ feedUrlEl.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();btn.click()}});
  document.querySelectorAll('[data-reader]').forEach(function(a){
   a.addEventListener('click',function(){
    if(window.JamalAnalytics)window.JamalAnalytics.track('rss_reader_click',{reader:a.getAttribute('data-reader')});
