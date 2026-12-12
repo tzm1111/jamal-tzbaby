@@ -6,7 +6,7 @@
 
 原文：https://tzm1111.github.io/jamal-tzbaby/about/
 
-页面更新：2026-11-17（页面维护日期，不代表文章首次创作日期）
+页面更新：2026-12-12（页面维护日期，不代表文章首次创作日期）
 
 # Jamal
 
@@ -54,7 +54,7 @@ AI 产品经理 · 智能客服与服务体验。
 
 **TZBABY 和 Jamal 是什么关系？**
 
-TZBABY 是唐哲马发布 AI 音乐作品使用的名字。本站收录五张专辑与 EP：NIGHT、HORIZON、Midnight Pulse、Chuchotements Nocturnes、NEON AFRO DRIVE，并提供网易云音乐曲目入口。 [查看音乐作品 →](https://tzm1111.github.io/jamal-tzbaby/projects/tzbaby-music/)
+TZBABY 是唐哲马发布 AI 音乐作品使用的名字。本站收录五张专辑与 EP：NIGHT、HORIZON、Midnight Pulse、Chuchotements Nocturnes、NEON AFRO DRIVE，其中 13 首可在本站直接播放，网易云音乐为次级入口。 [查看音乐作品 →](https://tzm1111.github.io/jamal-tzbaby/projects/tzbaby-music/)
 
 **非技术背景怎样学习 AI 产品？**
 
@@ -203,3 +203,24 @@ BUSINESS FIRST, AI WHERE IT MATTERS.
 ## Jamal
 
 [回到一些 Vibe ↗](https://tzm1111.github.io/jamal-tzbaby/#projects)
+
+
+## 判断不是观点，是要等结果来验的东西
+
+我把文章里的核心判断登记进了[判断账本](https://tzm1111.github.io/jamal-tzbaby/ledger/)，每条写清成立条件、证伪条件和复查日期，到期公开结账。四个判断原则：先理解业务、让证据可追溯、用状态证明完成、在行动里迭代。
+
+## 不只定义产品，也把想法做出来
+
+Aurora 2.0、TZBABY 音乐、判断账本与这个网站、鹦鹉之家。教学上，五周 1 对 1 训练营只讲方法：完整 PRD 不等于学会，追问定义、基线、原因。答案可以生成，判断不能外包。
+
+## 白天处理状态，夜里处理情绪
+
+TZBABY 五张专辑与 EP：NIGHT、HORIZON、Midnight Pulse、Chuchotements Nocturnes、NEON AFRO DRIVE。
+
+## 现在住在杭州，家里有一只小八
+
+2026 年 8 月 1 日，我在楼下遇见小八，不知道它是飞丢了还是被遗弃了。它成为[鹦鹉之家](https://tzm1111.github.io/jamal-tzbaby/projects/xiaoba-home/)的起点。
+
+## 最近，我在想人还剩什么
+
+更新于 2026 年 11 月 29 日，见[最近的我](https://tzm1111.github.io/jamal-tzbaby/now/)。
