@@ -25,8 +25,8 @@
       if (e.key === 'Escape') close();
     });
 
-    /* Scroll-condense: taller, more transparent pill at top; slimmer glass
-       pill once scrolled (keaton.top-style mechanism, our dimensions). */
+    /* Scroll-condense (keaton.top): no bar at all at the very top — logo and
+       entries float on the page; the glass pill only appears once scrolled. */
     var ticking = false;
     function onScroll() {
       header.classList.toggle('is-condensed', window.scrollY > 24);
