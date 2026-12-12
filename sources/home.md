@@ -59,7 +59,7 @@ AI 产品经理 · 电商智能客服与服务体验 在阿里巴巴店小蜜做
 
 [完整档案](https://tzm1111.github.io/jamal-tzbaby/about/) · [唐哲马是谁](https://tzm1111.github.io/jamal-tzbaby/about/#jamal-identity)
 
-[最近的我](https://tzm1111.github.io/jamal-tzbaby/now/)：工作上在研究售后 Agent 怎么分能力、分商家去规模化；工作之外在搭一套外置的工作系统，也在听 GTA6 的专辑。 更新于 2026 年 11 月 29 日。
+[最近的我](https://tzm1111.github.io/jamal-tzbaby/now/)：工作上在研究售后 Agent 怎么分能力、分商家去规模化；工作之外在搭一套外置的工作系统、研究 Personal Intelligence Agent，也在听 GTA6 的专辑。 更新于 2026 年 12 月 12 日。
 
 ### 我做判断的四个原则
 

@@ -26,6 +26,7 @@
 .now-section h2 { font-size:21px; line-height:1.5; margin:0 0 22px; font-weight:600; letter-spacing:.02em; }
 .now-section p { font-size:15px; line-height:2; margin:0 0 16px; color:#514b41; }
 .now-section p:last-of-type { margin-bottom:0; }
+.now-section p a { color:#494035; text-decoration:underline; text-decoration-color:#49403566; text-underline-offset:4px; }
 .now-related { display:inline-block; margin-top:24px; font-size:13px; line-height:1.7; color:#494035; text-decoration:underline; text-decoration-color:#49403544; text-underline-offset:5px; }
 .now-section a:focus-visible { outline-color:#514b41; }
 @media(hover:hover) and (pointer:fine) { .now-section:hover,.now-section:focus-within { transform:rotate(0deg) translateY(-4px); box-shadow:0 4px 6px #0003,5px 22px 28px -12px #000a; } }

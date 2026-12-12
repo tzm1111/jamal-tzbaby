@@ -220,4 +220,4 @@ TZBABY 五张专辑与 EP：NIGHT、HORIZON、Midnight Pulse、Chuchotements Noc
 
 最近还在研究 Personal Intelligence Agent——不只是会执行任务的助手，而是能帮人研究、挑战判断、沉淀认知、把判断变成行动的个人智能系统。我在用自己的工作和生活做实验：让它找反证、记判断、追结果，人留下来做决定和担责。这件事我写在[《托付》](https://tzm1111.github.io/jamal-tzbaby/posts/entrustment-personal-agent/)和[《我的 AI 工作系统》](https://tzm1111.github.io/jamal-tzbaby/posts/personal-ai-work-system/)里。
 
-Now 页更新于 2026 年 11 月 29 日，本幕补充于 2026 年 12 月，见[最近的我](https://tzm1111.github.io/jamal-tzbaby/now/)。
+Now 页更新于 2026 年 12 月 12 日，见[最近的我](https://tzm1111.github.io/jamal-tzbaby/now/)。
