@@ -7,6 +7,44 @@
 <h2 id="questions">地图要回答的四个问题</h2>
 <p>不是某位专家的预测准不准，而是：世界发生了什么变化？机制是什么——能力、资本、能源、制度、市场各自起了什么作用？价值流向哪里，谁拿到客户、利润和控制权，谁承担成本？我们因此改什么判断？</p>
 <p>背后的链条是：上游约束（电力、芯片、资本）→ 模型能力 → Agent 执行 → 工作与组织 → 产业与商业 → 价值与权力分配 → 需求侧反馈（注意力、购买力、信任、监管）反过来约束前面每一层。每一步都可能断，不自动传导。很多趋势叙事的错误，就是把这条链当成一根刚性管道。</p>
+<figure class="map-flow map-chain" aria-label="核心链路图">
+<figcaption>核心链路：每一步都可能断，不自动传导</figcaption>
+<div class="chain-row">
+<div class="chain-node gold"><strong>上游约束</strong><span>电力 · 芯片 · 资本</span></div><span class="chain-arrow">→</span>
+<div class="chain-node"><strong>模型能力</strong></div><span class="chain-arrow">→</span>
+<div class="chain-node"><strong>Agent 执行</strong></div><span class="chain-arrow">→</span>
+<div class="chain-node"><strong>工作与组织</strong></div><span class="chain-arrow">→</span>
+<div class="chain-node"><strong>产业与商业</strong></div><span class="chain-arrow">→</span>
+<div class="chain-node gold"><strong>价值与权力分配</strong><span>谁拿到客户、利润与控制权</span></div>
+</div>
+<div class="chain-feedback"><b>↩ 需求侧反馈</b>：注意力 · 购买力 · 信任 · 监管——反过来约束前面每一层。链条不是刚性管道，任何一环都可能断开，趋势不会自动传导到下一层。</div>
+</figure>
+<style>
+.map-flow{margin:36px 0;padding:26px 24px 20px;border:1px solid rgba(221,166,96,.35);border-radius:20px;background:rgba(221,166,96,.04)}
+.map-flow figcaption{font-size:15px;font-weight:700;color:var(--paper,#f0ece3);margin-bottom:18px}
+.chain-row{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}
+.chain-node{flex:1 1 118px;border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:13px 12px;background:rgba(255,255,255,.03);text-align:center}
+.chain-node strong{display:block;font-size:15px;color:var(--paper,#f0ece3);line-height:1.45}
+.chain-node span{display:block;margin-top:5px;font-size:12px;line-height:1.55;color:#a8a49d}
+.chain-node.gold{border-color:rgba(221,166,96,.6)}
+.chain-node.teal{border-color:rgba(127,212,201,.55)}
+.chain-arrow{align-self:center;color:#dda660;font-size:17px;flex:none}
+.chain-feedback{margin-top:14px;border:1px dashed rgba(127,212,201,.55);border-radius:14px;padding:13px 16px;font-size:13.5px;line-height:1.7;color:#a8a49d}
+.chain-feedback b{color:#7fd4c9}
+.map-flow .flow-note{margin:14px 0 0;font-size:13.5px;line-height:1.7;color:#a8a49d}
+.evi-steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.evi-steps li{position:relative;padding:0 0 18px 46px}
+.evi-steps li::before{content:attr(data-n);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;display:grid;place-content:center;font:700 13px ui-monospace,Menlo,monospace;background:#dda660;color:#0e1420}
+.evi-steps li::after{content:"";position:absolute;left:14px;top:34px;bottom:2px;border-left:2px dashed rgba(221,166,96,.45)}
+.evi-steps li:last-child{padding-bottom:2px}
+.evi-steps li:last-child::after{display:none}
+.evi-steps strong{display:block;font-size:15px;color:var(--paper,#f0ece3);line-height:1.55;padding-top:4px}
+.evi-steps p{margin:4px 0 0;font-size:13.5px;line-height:1.7;color:#a8a49d}
+.evi-branch{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.evi-branch div{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:11px 13px;font-size:13.5px;line-height:1.65;color:#a8a49d;background:rgba(255,255,255,.03)}
+.evi-branch b{color:var(--paper,#f0ece3)}
+@media(max-width:760px){.map-flow{padding:20px 14px 16px}.chain-node{flex-basis:calc(50% - 8px)}.chain-arrow{display:none}.evi-branch{grid-template-columns:1fr}}
+</style>
 <h2 id="lines">九条观察线</h2>
 <p>一、上游约束与弱 RSI。AI 是否实质加速自身研发？代码由 AI 写的比例不等于研发加速，实验设计、方向选择、失败归因才是瓶颈。没有计量，弱 RSI 只是感觉词。</p>
 <p>二、Agent 执行与协作净收益。多 Agent 是否产生超越单 Agent 的净收益，扣掉协调、冲突和返工之后？一万个 Agent 并行探索数学问题的案例证明并行可能，不证明企业可以替代部门——验证成本决定并行规模。</p>
@@ -67,6 +105,19 @@
 <p>三个案例的共同结论：地图初步可用，但还不能证明它让我的判断变好了。这个证明要等 2027 年的证据和年底的判定。</p>
 <h2 id="update">地图怎样更新，怎样废弃</h2>
 <p>入图规则：重要事件先问属于哪条线、对应哪些维度、支持还是反驳、口径变没变、改变哪个判断、还不能推出什么。没有改变任何判断时，如实记“暂未改变判断”。</p>
+<figure class="map-flow map-evidence" aria-label="证据入图流程图">
+<figcaption>证据入图流程：答不上来，不入图</figcaption>
+<ol class="evi-steps">
+<li data-n="1"><strong>新证据 / 事件出现</strong><p>先核来源层级：一手、独立研究、媒体，还是厂商自述。</p></li>
+<li data-n="2"><strong>属于哪条观察线？</strong><p>归不了类的单列「图外」，不为整齐强行归类。</p></li>
+<li data-n="3"><strong>对应哪些证据维度？</strong><p>能力、采用、经济、分配、因果——可多选，独立判定。</p></li>
+<li data-n="4"><strong>支持还是反驳？口径变没变？</strong><p>反证出现先降级再解释，不保护旧判断。</p></li>
+<li data-n="5"><strong>改变了哪个具体判断？</strong><p>答不上来，不入图，不凑数。</p></li>
+<li data-n="6"><strong>入图，并标注边界</strong>
+<div class="evi-branch"><div><b>改变了判断</b>：写明改变了什么、还不能推出什么。</div><div><b>没改变</b>：如实记「暂未改变判断」。</div></div></li>
+</ol>
+<p class="flow-note">升降级规则：只有独立事实证据或真实业务结果能升置信；观点一致、叙事共识、厂商自述不升。</p>
+</figure>
 <p>节奏绑定证据产生机制，不绑定日历：财报季看资本替代与付费模式，平台规则与成交数据看消费入口，拍卖与能源数据看物理闭环，实验室报告看弱 RSI。无证据不更新，不为维护而维护。</p>
 <p>升降级规则：只有独立事实证据或真实业务结果能升置信；反证出现先降级再解释，不保护旧判断。出现无法归类的现象，单列“图外”区，积累到形成机制再成线，不为整齐强行归类。</p>
 <p>复盘节点：先检查地图是否产生过判断变化，之后按季度复盘。如果一张地图一年下来没有改变过任何判断，它就该被降级或废弃。</p>
