@@ -46,7 +46,7 @@ AI 产品经理 · 电商售后 Agent 在阿里巴巴做售后 Agent：先在平
 
 理解 AI 如何改变世界，形成可验证的独立判断。
 
-- [PI · Personal Intelligence](https://tzm1111.github.io/jamal-tzbaby/now/)：把自己当成一个系统来运行——战略、研究、挑战、沉淀与主动推进，目标是形成独立判断，并把判断变成行动。
+- [PI · Personal Intelligence](https://tzm1111.github.io/jamal-tzbaby/posts/personal-intelligence-agent/)：把自己当成一个系统来运行——战略、研究、挑战、沉淀与主动推进，目标是形成独立判断，并把判断变成行动。
 - [AI 工作系统](https://tzm1111.github.io/jamal-tzbaby/posts/personal-ai-work-system/)：以 Agent 重构个人工作流，人专注判断与取舍。
 - [2027 AI 观察地图](https://tzm1111.github.io/jamal-tzbaby/posts/)：9 条观察线、10 个命题，五类独立证据维度，持续观察、按证据更新。
 
@@ -57,7 +57,7 @@ AI 产品经理 · 电商售后 Agent 在阿里巴巴做售后 Agent：先在平
 - [我的 AI 工作系统：如何让一次经验变成下一次的能力](https://tzm1111.github.io/jamal-tzbaby/posts/personal-ai-work-system/)：把值得保留的经验变成可调用、可检查、可更新的规则，为下一次工作留下可靠的起点。
 - [如何成为一名合格的 AI PM：从理解问题，到为产品判断负责](https://tzm1111.github.io/jamal-tzbaby/posts/qualified-ai-pm/)：理解问题，解释技术与方案的取舍，让设计可靠落地，并为下一轮判断找到依据。
 
-[全部 15 篇思考与方法](https://tzm1111.github.io/jamal-tzbaby/posts/)
+[全部 16 篇思考与方法](https://tzm1111.github.io/jamal-tzbaby/posts/)
 
 ## 关于我
 

@@ -17,6 +17,7 @@ Jamal、唐哲马与 TZBABY 的身份关系及经历以[公开档案](https://tz
 - [唐哲马是谁｜Jamal 的产品经历、AI PM 教学与音乐作品](https://tzm1111.github.io/jamal-tzbaby/about/): 唐哲马（Jamal），做电商售后 Agent 的 AI 产品经理。曾在拼多多参与鹦鹉智能客服早期建设并独立负责高价值服务体验业务；现于阿里巴巴，先在平台客服从 0 到 1 搭建售后 Agent 链路，再到店小蜜负责商家侧规模化，主线是授权、验收与约束退役。
 
 ## 文章与方法
+- [我给自己造了一个 Personal Intelligence Agent](https://tzm1111.github.io/jamal-tzbaby/posts/personal-intelligence-agent/): AI 助手越用越顺手，判断却没有变好。我为什么给自己造了一个会反对我的 Personal Intelligence Agent：问题从哪来、终极目标怎么定、五职责与硬纪律如何运行、纠偏如何让系统持续进化。 [Markdown 全文](https://tzm1111.github.io/jamal-tzbaby/sources/posts-personal-intelligence-agent.md)
 - [懂业务的人，才知道 AI 该用在哪 — 唐哲马 Jamal](https://tzm1111.github.io/jamal-tzbaby/posts/business-first/): “我要退款”只有四个字。真正的产品问题，藏在这四个字之后。 [Markdown 全文](https://tzm1111.github.io/jamal-tzbaby/sources/posts-business-first.md)
 - [售后 Agent 的价值，是让事情真正往前走 — 唐哲马 Jamal](https://tzm1111.github.io/jamal-tzbaby/posts/agent-work-system/): 会解释、能执行、能判责与能闭环，是四个不同的产品问题。 [Markdown 全文](https://tzm1111.github.io/jamal-tzbaby/sources/posts-agent-work-system.md)
 - [我的 AI 工作系统：如何让一次经验变成下一次的能力](https://tzm1111.github.io/jamal-tzbaby/posts/personal-ai-work-system/): 把值得保留的经验变成可调用、可检查、可更新的规则，为下一次工作留下可靠的起点。 [Markdown 全文](https://tzm1111.github.io/jamal-tzbaby/sources/posts-personal-ai-work-system.md)
