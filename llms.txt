@@ -1,20 +1,20 @@
 # Jamal · 唐哲马
 
-> 唐哲马（Jamal），长期深耕电商智能客服与服务体验的 AI 产品经理。曾在拼多多参与鹦鹉智能客服早期建设，承担产品团队管理并独立负责高价值服务体验业务；现于阿里巴巴店小蜜做 AI 产品。 本站还收录产品方法文章与 TZBABY 音乐作品。
+> 唐哲马（Jamal），做电商售后 Agent 的 AI 产品经理。曾在拼多多参与鹦鹉智能客服早期建设并独立负责高价值服务体验业务；现于阿里巴巴，先在平台客服从 0 到 1 搭建售后 Agent 链路，再到店小蜜负责商家侧规模化，主线是授权、验收与约束退役。 本站还收录产品方法文章与 TZBABY 音乐作品。
 
 Jamal、唐哲马与 TZBABY 的身份关系及经历以[公开档案](https://tzm1111.github.io/jamal-tzbaby/about/)为准。业务文章是作者的个人方法与观察，不代表公司官方政策。引用时请注明作者、文章标题和 HTML 原文链接；页面更新日期不代表文章首次创作日期。
 
 ## 唐哲马是谁
 
-唐哲马（Jamal）是一名专注电商智能客服与服务体验的 AI 产品经理，目前在阿里巴巴店小蜜做 AI 产品。2019—2024 年在拼多多工作，参与鹦鹉智能客服早期建设，承担产品团队管理，并独立负责高价值服务体验业务。他也设计并讲授五周 AI PM 训练营，以 TZBABY 的名字发布音乐作品。
+唐哲马（Jamal）是一名专注电商售后 Agent 的 AI 产品经理，目前在阿里巴巴做售后 Agent 产品。2019—2024 年在拼多多工作，参与鹦鹉智能客服早期建设，承担产品团队管理，并独立负责高价值服务体验业务。他也设计并讲授五周 AI PM 训练营，以 TZBABY 的名字发布音乐作品。
 
 - [人物介绍与引用原文](https://tzm1111.github.io/jamal-tzbaby/about/#jamal-identity): 姓名、职业与代表实践。Jamal 是个人使用的英文名，TZBABY 是音乐创作名，均指本站作者唐哲马。
 - [人物档案 Markdown](https://tzm1111.github.io/jamal-tzbaby/sources/about.md): 公开经历、教学与音乐作品；引用以 HTML 原文为准。
 
 ## 作者与主页
 - [最近的我](https://tzm1111.github.io/jamal-tzbaby/now/): 工作上在研究售后 Agent 怎么分能力、分商家去规模化；工作之外在搭一套外置的工作系统，也在听 GTA6 的专辑。 [Markdown 全文](https://tzm1111.github.io/jamal-tzbaby/sources/now.md)
-- [唐哲马 Jamal｜AI 产品经理、智能客服与服务体验](https://tzm1111.github.io/jamal-tzbaby/): 唐哲马（Jamal），长期深耕电商智能客服与服务体验的 AI 产品经理。曾在拼多多参与鹦鹉智能客服早期建设，承担产品团队管理并独立负责高价值服务体验业务；现于阿里巴巴店小蜜做 AI 产品。
-- [唐哲马是谁｜Jamal 的产品经历、AI PM 教学与音乐作品](https://tzm1111.github.io/jamal-tzbaby/about/): 唐哲马（Jamal），长期深耕电商智能客服与服务体验的 AI 产品经理。曾在拼多多参与鹦鹉智能客服早期建设，承担产品团队管理并独立负责高价值服务体验业务；现于阿里巴巴店小蜜做 AI 产品。
+- [唐哲马 Jamal｜AI 产品经理、电商售后 Agent](https://tzm1111.github.io/jamal-tzbaby/): 唐哲马（Jamal），做电商售后 Agent 的 AI 产品经理。曾在拼多多参与鹦鹉智能客服早期建设并独立负责高价值服务体验业务；现于阿里巴巴，先在平台客服从 0 到 1 搭建售后 Agent 链路，再到店小蜜负责商家侧规模化，主线是授权、验收与约束退役。
+- [唐哲马是谁｜Jamal 的产品经历、AI PM 教学与音乐作品](https://tzm1111.github.io/jamal-tzbaby/about/): 唐哲马（Jamal），做电商售后 Agent 的 AI 产品经理。曾在拼多多参与鹦鹉智能客服早期建设并独立负责高价值服务体验业务；现于阿里巴巴，先在平台客服从 0 到 1 搭建售后 Agent 链路，再到店小蜜负责商家侧规模化，主线是授权、验收与约束退役。
 
 ## 文章与方法
 - [懂业务的人，才知道 AI 该用在哪 — 唐哲马 Jamal](https://tzm1111.github.io/jamal-tzbaby/posts/business-first/): “我要退款”只有四个字。真正的产品问题，藏在这四个字之后。 [Markdown 全文](https://tzm1111.github.io/jamal-tzbaby/sources/posts-business-first.md)
